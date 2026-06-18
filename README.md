@@ -1,2 +1,1 @@
-# clase11_univalle_firebase
-# clase11_univalle_firebase
+# Autentication y uso de base de datos firestore
